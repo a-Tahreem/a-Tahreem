@@ -4,10 +4,19 @@
 
 ## About Me 🌟
 
-🎓 Currently pursuing a Master's degree in Bioinformatics at Université Paris Cité. <br>
-🌱 Passionate about Machine Learning, Artificial Intelligence, and their applications in data science. <br>
-📊 Interested in developing efficient methods to process, analyze, and utilize data effectively. <br>
-⚡ Goal: To apply computational techniques to advance research and create impactful solutions in AI and analytics. <br>
+🧬 AI Engineer specialized in AI for healthcare and toxicology.
+
+I design and build AI solutions that turn complex biological and chemical data into actionable predictions, with a focus on toxicity prediction and drug safety.
+
+🤖 Machine Learning & Computer Vision: developing and training predictive models, including deep learning on biological images (cell imaging, phenotypic profiling).
+
+📊 Data Science & Data Engineering: building end-to-end pipelines, from raw data collection and processing to analysis, modeling and visualization.
+
+💻 Full-Stack Development: creating platforms and tools that make AI models accessible and usable by researchers.
+
+⚡ My goal: bridge AI and life sciences to build reliable, impactful tools that accelerate research and improve health outcomes.
+
+Skills: Artificial Intelligence · Machine Learning · Deep Learning · Computer Vision · Predictive Modeling · Data Science · Data Engineering · Full-Stack Development · AI for Healthcare · Computational Toxicology · Cheminformatics · Bioinformatics · Python · SQL · PyTorch · Scikit-learn
 
 </div>
 
@@ -51,4 +60,3 @@ Here are some of the languages, frameworks, and tools I specialize in or current
 Feel free to reach out if you’d like to discuss AI, data science, bioinformatics, or collaborate on exciting projects! 😊
 
 📩 **Email:** [tahreem.abbasi@etu.u-paris.fr](mailto:tahreem.abbasi@etu.u-paris.fr)  
-💼 **LinkedIn:** 
